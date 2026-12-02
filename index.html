@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Pizzaria Chama</title>
-    <link href="Style.css" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src=""></script>
-    <script src=""></script>
+
+    <link href="css/Style.css" rel="stylesheet">
     
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -25,31 +29,26 @@
 </head>
 
 <body class="bg-gray-50">
-    <nav class="nav_bar bg-primary shadow-md">
-        <div class="botton_opcoes md:hidden">
-            <i data-feather="menu"></i>
-        </div>
-
-        <div class="pesquisa_nav hidden md:block">
-            <div class="relative">
-                <input type="text" placeholder="Buscar pizzas..." class="px-4 py-2 rounded-full w-64 focus:outline-none focus:ring-2 focus:ring-accent">
-                <i data-feather="search" class="absolute right-3 top-2.5 text-gray-500"></i>
-            </div>
-        </div>
+    <nav class="nav_bar">
 
         <div class="logo">
-            <img src="imagens/LogoPizza.png" alt="Pizza Chama Logo" class="imglogo">
+            <img src="../imagens/LogoPizza.png" alt="Pizzaria Chama" class="imglogo">
         </div>
 
-        <div class="cadrastro_nav flex space-x-4">
-            <a href="#" class="bg-white px-4 py-2 rounded-full text-primary font-bold hover:bg-gray-100 transition">Login</a>
-            <a href="#" class="bg-accent px-4 py-2 rounded-full text-white font-bold hover:bg-opacity-90 transition">Cadastro</a>
+        <div class="pesquisa_nav">
+            <input type="text" placeholder="Buscar pizzas...">
         </div>
+
+        <div class="cadastro_nav">
+            <a href="#" class="btn-login">Login</a>
+            <a href="#" class="btn-cadastro">Cadastro</a>
+        </div>
+
     </nav>
 
     <div class="corpo container mx-auto px-4 py-8">
         <div class="carrossel bg-accent rounded-xl overflow-hidden shadow-lg mb-8">
-            <img src="imagens/bannerPizza.png" alt="Banner da Pizzaria chama" class="imgcontainer">
+            <img src="../imagens/bannerPizza.png" alt="Banner da Pizzaria chama" class="imgcontainer">
         </div>
 
         <div class="amostra grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
@@ -73,7 +72,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <!-- Pizza 1 -->
                 <div class="pizza-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
-                    <img src="imagens/PIZZA-MARGHERITA.jpg" alt="Pizza Margherita" class="w-full h-48 object-cover">
+                    <img src="../imagens/PIZZA-MARGHERITA.jpg" alt="Pizza Margherita" class="w-full h-48 object-cover">
                     <div class="p-4">
                         <h3 class="text-xl font-bold text-accent">Margherita</h3>
                         <p class="text-gray-600 mt-2">Molho de tomate, mussarela, manjericão fresco</p>
@@ -86,7 +85,7 @@
 
                 <!-- Pizza 2 -->
                 <div class="pizza-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
-                    <img src="imagens/image-51.jpg" alt="Pizza Calabresa" class="w-full h-48 object-cover">
+                    <img src="../imagens/image-51.jpg" alt="Pizza Calabresa" class="w-full h-48 object-cover">
                     <div class="p-4">
                         <h3 class="text-xl font-bold text-accent">Calabresa</h3>
                         <p class="text-gray-600 mt-2">Molho de tomate, mussarela, calabresa, cebola</p>
@@ -99,7 +98,7 @@
 
                 <!-- Pizza 3 -->
                 <div class="pizza-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
-                    <img src="imagens/389528334-curiosidades-sobre-a-pizza-portuguesa.jpg" alt="Pizza Portuguesa" class="w-full h-48 object-cover">
+                    <img src="../imagens/389528334-curiosidades-sobre-a-pizza-portuguesa.jpg" alt="Pizza Portuguesa" class="w-full h-48 object-cover">
                     <div class="p-4">
                         <h3 class="text-xl font-bold text-accent">Portuguesa</h3>
                         <p class="text-gray-600 mt-2">Molho de tomate, mussarela, presunto, ovos, cebola, azeitonas</p>
@@ -112,7 +111,7 @@
 
                 <!-- Pizza 4 -->
                 <div class="pizza-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
-                    <img src="imagens/blog-receita-frango-catupiry.jpg" alt="Pizza Frango Catupiry" class="w-full h-48 object-cover">
+                    <img src="../magens/blog-receita-frango-catupiry.jpg" alt="Pizza Frango Catupiry" class="w-full h-48 object-cover">
                     <div class="p-4">
                         <h3 class="text-xl font-bold text-accent">Frango Catupiry</h3>
                         <p class="text-gray-600 mt-2">Molho de tomate, mussarela, frango desfiado, catupiry</p>
@@ -125,7 +124,7 @@
 
                 <!-- Pizza 5 -->
                 <div class="pizza-card bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition duration-300">
-                    <img src="imagens/imeretian-khachapuri-cheese-lemon-side-view-1.jpg" alt="Pizza Quatro Queijos" class="w-full h-48 object-cover">
+                    <img src="../imagens/imeretian-khachapuri-cheese-lemon-side-view-1.jpg" alt="Pizza Quatro Queijos" class="w-full h-48 object-cover">
                     <div class="p-4">
                         <h3 class="text-xl font-bold text-accent">Quatro Queijos</h3>
                         <p class="text-gray-600 mt-2">Molho de tomate, mussarela, provolone, parmesão, gorgonzola</p>

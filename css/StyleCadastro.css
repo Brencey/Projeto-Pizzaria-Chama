@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #FFF3D0;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.tudo{
+    justify-items: center;
+}
+
+.tudo h1{
+    text-align: center;
+    font-size: 60px;
+    font-weight: bolder;
+    position: static;
+    margin: 10px 300px;
+}
+
+.pagina_cadastro{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    margin: 40px;
+    gap: 40px;
+}
+
+/* Campo do cadastro */
+.campo_cadastro {
+    background-color: #FFFFFF;
+    width: 430px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 7px black;
+    box-shadow: 0 8px 20px rgba(80, 35, 10, 0.18);
+}
+
+/* Dados do formulário */
+.dados_cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dados_cadastro label {
+    color: #713719;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.dados_cadastro input {
+    width: 100%;
+    height: 42px;
+    padding: 10px;
+    border: 2px solid #E6C99B;
+    border-radius: 8px;
+    background-color: #FFFCF5;
+    outline: none;
+    font-size: 15px;
+    color: #4A2818;
+    transition: 0.3s;
+}
+
+.dados_cadastro input:focus {
+    border-color: #E53925;
+    box-shadow: 0 0 5px rgba(229, 57, 37, 0.3);
+}
+
+/* Botões */
+.button_cadastro {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button_cadastro button, .button_cadastro a{
+    flex: 1;
+    height: 45px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button_cadastro a{
+    text-align: center;
+    align-content: center;
+}
+
+/* Botão enviar */
+.button_cadastro button:first-child {
+    background-color: #D62820;
+    color: white;
+}
+
+.button_cadastro button:first-child:hover {
+    background-color: #A91E18;
+    transform: translateY(-2px);
+}
+
+/* Botão voltar */
+.button_cadastro a{
+    background-color: #FFC928;
+    color: #542D18;
+}
+
+.button_cadastro a:hover {
+    background-color: #E9AE00;
+    transform: translateY(-2px);
+}
+
+/* Seções das imagens */
+#img1{
+    
+    background-image: url(../imagens/PIZZAA.png);
+    background-size: cover;
+
+    box-shadow: inset 0 0 27px 5px rgb(255, 255, 255);
+}
+
+#img2{
+
+    background-image: url(../imagens/QUENTE.png);
+    background-size: cover;
+
+    box-shadow: inset 0 0 27px 5px #FFF3D0;
+}
+
+.imagem_cadastro{
+    border-radius: 5px;
+    transition: 1s;
+    width: 360px;
+    height: 500px;
+}
+
+.imagem_cadastro:hover{
+    transform: translateY(-20px);
+    transition: 1s;
+
+}
+
+/* Responsividade */
+@media(max-width:1300px){
+    .tudo h1{
+        font-size: 38px;
+    }
+
+    #img1, #img2{
+        background-position-x: center;
+        background-size: 70%;
+    }
+}
+
+
+@media (max-width: 1000px){
+    .tudo h1{
+        font-size: 35px;
+    }
+
+    .imagem_cadastro{
+        height: 450px;
+        width: 180px;
+    }
+}
+
+@media (max-width: 900px) {
+
+    .tudo{
+        justify-items: center;
+    }
+
+    .tudo h1{
+        position: relative;
+        width: 800px;
+        font-size: 30px;
+    }
+
+    body {
+        flex-wrap: wrap;
+        overflow-x: hidden;
+    }
+
+    body > section:not(.campo_cadastro) {
+        width: 150px;
+        height: 180px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .campo_cadastro {
+        width: 100%;
+        padding: 25px;
+    }
+
+    body > section:not(.campo_cadastro) {
+        display: none;
+    }
+}
+
+@media (max-width: 750px) {
+        .tudo{
+        margin-top: 30px;
+        justify-content: none;
+    }
+
+    .tudo h1{
+        width: 400px;
+        font-size: 20px;
+    }
+}

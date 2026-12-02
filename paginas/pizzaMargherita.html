@@ -1,0 +1,110 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzaria Chama</title>
+    <link href="../css/Style.css" rel="stylesheet">
+    <link href="../css/StylePizzas.css" rel="stylesheet">
+
+    <script src="../script/script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    
+</head>
+
+<body>
+
+    <nav class="nav_bar">
+
+        <div class="logo">
+            <img src="../imagens/LogoPizza.png" alt="Pizzaria Chama" class="imglogo">
+        </div>
+
+        <div class="pesquisa_nav">
+            <input type="text" placeholder="Buscar pizzas...">
+        </div>
+
+        <div class="cadastro_nav">
+            <a href="/codigo.html" class="btn-cadastro">Codigo</a>
+        </div>
+
+    </nav>
+
+    <main class="container">
+
+        <!-- Informações da pizza -->
+        <section class="produto">
+
+            <div class="imagem-area">
+                <img src="../imagens/margheritaC.jpg" alt="Imagem da pizza">
+                <div class="estrelas">★★★★★</div>
+            </div>
+
+            <div class="informacoes">
+
+                <h1>Pizza Margherita</h1>
+
+                <div class="ingredientes">
+                    <h3>Ingredientes:</h3>
+                    <p>
+                        massa de pizza, molho de tomate, queijo muçarela (ou muçarela de búfala) e 
+                        folhas de manjericão fresco, finalizados com um fio de azeite
+                    </p>
+
+                    <h2>34.90</h2>
+                </div>
+
+                <div class="botoes">
+                    <a onclick="enviarPizza('Margherita', 34.90);">COMPRAR</a>
+                    <a onclick="enviarPizza()">COMPRAR</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Comentários -->
+        <section class="comentarios">
+
+            <div class="comentario">
+                <p class="texto-comentario">
+                    Pizza maravilhosa! Chegou quentinha e muito saborosa.
+                </p>
+
+                <div class="avaliacao">
+                    <img src="../imagens/perfilF.png" class="foto-perfil" alt="">
+                    <span class="estrelas">★★★★★</span>
+                </div>
+            </div>
+
+            <div class="comentario">
+                <p class="texto-comentario">
+                    Gostei bastante! A massa é muito boa e os ingredientes são de qualidade.
+                </p>
+
+                <div class="avaliacao">
+                    <img src="../imagens/perfilF.png" class="foto-perfil" alt="">
+                    <span class="estrelas">★★★★★</span>
+                </div>
+            </div>
+
+            <div class="comentario">
+                <p class="texto-comentario">
+                    Uma das melhores pizzas que já experimentei. Recomendo!
+                </p>
+
+                <div class="avaliacao">
+                    <img src="../imagens/perfilF.png" class="foto-perfil" alt="">
+                    <span class="estrelas">★★★★★</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

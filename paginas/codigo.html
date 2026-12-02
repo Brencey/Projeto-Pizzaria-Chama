@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pizzaria Chama</title>
+    
+    <script src="../script/script.js" defer></script>
+
+    <link rel="stylesheet" href="../css/Style.css">
+    <link rel="stylesheet" href="../css/StyleCodigo.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="nav_bar">
+
+        <div class="logo">
+            <img src="imagens/LogoPizza.png" alt="Pizzaria Chama" class="imglogo">
+        </div>
+
+        <div class="pesquisa_nav">
+            <input type="text" placeholder="Buscar pizzas...">
+        </div>
+
+        <div class="cadastro_nav">
+            <a href="indexC.html" class="btn-voltar">Voltar</a>
+        </div>
+
+    </nav>
+
+    <main class="conteiner_pedido">
+
+        <section class="erro_card" id="display_codigo">
+            <div class="id_invalido">ESSE CODIGO NÃO EXISTE KKKJ😂🫵 BOBÃO</div>
+        </section>
+
+        <section class="consultar_card" id="">
+
+            <div class="pedido_titulo">
+                <span class="icone_pizza">🍕</span>
+                <h1>Consulte seu pedido:</h1>
+                <p>Pizzaria Chama protege seus dados com 100% de segurança.</p>
+            </div>
+
+            <form method=""  id="formConsulta">
+
+                <div class="grupo_input">
+                    <label for="codigo">Digite o seu Codigo:</label>
+                    <input type="text" id="codigo" name="codigo"
+                    value="">
+                </div>
+
+                <button class="btn_consultar" onclick="consultar_id()">
+                    Consultar 🍕
+                </button>
+
+                
+
+            </form>
+
+        </section>
+
+        <section class="pedido_card" id="display_codigo">
+
+            <div class="pedido_titulo">
+                <span class="icone_pizza">🍕</span>
+                <h1>Dados do pedido:</h1>
+                <p>Agora é so aguardar que sua pizza chegará quentinha.</p>
+            </div>
+
+            <form method="">
+
+                <div class="grupo_input">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome"
+                    value="" readonly>
+                </div>
+
+                <div class="grupo_input">
+                    <label for="cpf">CPF</label>
+                    <input type="text" id="cpf" name="cpf"
+                    value="" readonly>
+                </div>
+
+                <div class="grupo_input">
+                    <label for="pizza">Pizza escolhida</label>
+                    <input type="text" id="pizza" name="pizza"
+                     value="" readonly>
+                </div>
+
+                <div class="grupo_input">
+                    <label for="total">Total do pedido</label>
+                    <input type="text" id="total" name="total"
+                    value="" readonly>
+                </div>
+
+                <div class="grupo_input">
+                    <label for="endereco">Endereço de entrega</label>
+                    <input type="text" id="endereco" name="endereco" 
+                    value="" readonly>
+                </div>
+
+                <a href="indexC.html" class="btn_finalizar">
+                    Comcluido 🍕
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Pizzaria Chama - Chama nois que a pizza boa é garantida!</p>
+    </footer>   
+</body>
+
+</html>
