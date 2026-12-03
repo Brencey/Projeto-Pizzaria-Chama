@@ -65,4 +65,9 @@ Durante o desenvolvimento, foram explorados conceitos como:
 - etc.
 ---
 
+## Serão necessários:
+- Instalar as bibliotecas supabase, Flask e Customtkinder;
+
+- Rodar o arquivo no terminal em um servidor local Flask;
+
 **Projeto desenvolvido apenas para fins educacionais e de aprendizado.** 🔥🔥🔥🔥🔥🔥🔥🔥
